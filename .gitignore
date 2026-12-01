@@ -5,3 +5,4 @@
 .superset/.port
 .superset/.server.pid
 .superset/config.local.json
+agents.md
